@@ -1,0 +1,10 @@
+yfinance
+boto3
+pydantic
+pandas
+pyarrow
+requests
+psycopg2-binary
+awscrt
+loguru
+python-telegram-bot

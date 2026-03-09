@@ -1,0 +1,6 @@
+python-telegram-bot
+sqlalchemy
+psycopg2-binary
+yfinance
+loguru
+boto3
